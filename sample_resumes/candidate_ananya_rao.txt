@@ -1,0 +1,20 @@
+Ananya Rao
+Aspiring Data Scientist | Python Developer
+
+Summary:
+Final year Computer Science student with 1 year of internship experience in
+machine learning and data automation projects.
+
+Skills:
+Python, Pandas, NumPy, Scikit-learn, Flask, FastAPI, SQL, Git, Machine Learning,
+Data Analysis, Problem Solving
+
+Experience:
+AI Intern, TechNova Solutions (1 year)
+- Built data automation pipelines using Python and Pandas
+- Developed REST APIs using FastAPI for internal ML services
+- Worked with scikit-learn to build classification models
+- Used Git for version control and collaborated in an Agile team
+
+Education:
+B.E. Computer Science and Engineering, 2026

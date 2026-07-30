@@ -1,0 +1,17 @@
+Rahul Menon
+Software Developer
+
+Summary:
+Software developer with 2 years of experience primarily in web development.
+
+Skills:
+JavaScript, React, Node.js, HTML, CSS, MySQL, Git
+
+Experience:
+Frontend Developer, WebCraft Pvt Ltd (2 years)
+- Built responsive web applications using React and Node.js
+- Worked with MySQL for database management
+- Collaborated with backend teams using REST APIs
+
+Education:
+B.Tech Information Technology, 2024

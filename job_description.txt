@@ -1,0 +1,19 @@
+Job Title: Junior Python Developer (AI/ML Focus)
+
+We are looking for a Junior Python Developer to join our AI Automation team.
+
+Requirements:
+- Strong proficiency in Python
+- Experience with machine learning libraries such as scikit-learn, pandas, numpy
+- Familiarity with REST API development using Flask or FastAPI
+- Basic understanding of SQL and database concepts
+- Experience with Git and version control
+- Exposure to deep learning frameworks like PyTorch or TensorFlow is a plus
+- Good communication and problem solving skills
+- 0-2 years of experience preferred
+
+Responsibilities:
+- Build and maintain data automation pipelines
+- Assist in developing machine learning models
+- Collaborate with the team using Agile practices
+- Write clean, tested, and well-documented code
